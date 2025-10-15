@@ -1,0 +1,649 @@
+31.8271 	INFO 	Loaded monitor calibration from ['2025_08_06 22:11']
+32.2517 	INFO 	Using renderer 'Intel(R) UHD Graphics' for graphics
+32.2517 	INFO 	OpenGL version supported by driver is 4..
+32.2694 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=True, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000025C235B8F10>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000025C235B8EB0>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=True, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x0000025C236727A0>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(0.0), np.float64(0.0)], screen=0, size=array([1366,  768]), stencilBits=8, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+32.2695 	EXP 	window1: backgroundImage = ''
+32.2695 	EXP 	window1: backgroundFit = 'none'
+32.5494 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+32.5494 	EXP 	window1: recordFrameIntervals = False
+32.6817 	EXP 	window1: recordFrameIntervals = True
+32.8654 	EXP 	Screen (0) actual frame rate measured at 60.08Hz
+32.8655 	EXP 	window1: recordFrameIntervals = False
+32.9516 	INFO 	keyboard.Keyboard is using ptb backend.
+32.9517 	EXP 	Word priming: status = STARTED
+32.9742 	EXP 	Created text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+33.0513 	EXP 	Created slider = Slider(__class__=<class 'psychopy.visual.slider.Slider'>, autoDraw=False, autoLog=True, borderColor=None, color=None, colorSpace='rgb', depth=-1, fillColor=None, flip=False, font='Noto Sans', granularity=0.0, labelColor=None, labelHeight=np.float64(0.05000000000000001), labelWrapWidth=None, labels=['Familiar', 'Unfamiliar'], lineColor=None, markerColor=None, name='slider', opacity=None, ori=0.0, pos=array([ 0. , -0.3]), readOnly=False, self=UNKNOWN, size=array([1. , 0.1]), startValue=None, style='rating', styleTweaks=[], ticks=array([1, 2, 3, 4, 5]), units='height', win=Window(...))
+33.0518 	EXP 	Created text_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text_2', opacity=1, ori=0.0, pos=array([0. , 0.3]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+33.1026 	EXP 	Created text_3 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05000000000000001), italic=False, languageStyle='LTR', name='text_3', opacity=1, ori=0.0, pos=array([ 0. , -0.3]), rgb=UNKNOWN, text='Click to submit', units='height', win=Window(...), wrapWidth=1)
+0.0016 	EXP 	slider: autoLog = True
+0.0016 	EXP 	slider: styleTweaks = []
+0.0016 	EXP 	slider: styleTweaks = []
+0.0016 	EXP 	slider: styleTweaks = []
+0.0016 	EXP 	slider: styleTweaks = []
+0.0016 	EXP 	slider: contrast = 1.0
+0.0016 	EXP 	slider: markerPos = None
+0.0016 	EXP 	slider: autoLog = True
+0.0016 	EXP 	textbox: autoLog = True
+0.0069 	EXP 	Imported OneDrive/Study_words.xlsx as conditions, 10 conditions, 1 params
+0.0072 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'study_word': 'cushion', 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+0.0168 	EXP 	text: height = np.float64(0.05000000000000001)
+0.0168 	EXP 	text: height = np.float64(0.05000000000000001)
+0.0168 	EXP 	text: height = np.float64(0.05000000000000001)
+0.0168 	EXP 	text: text = 'cushion'
+0.0168 	EXP 	slider: markerPos = None
+0.0168 	EXP 	slider: markerPos = None
+0.0168 	EXP 	text: autoDraw = True
+0.0168 	EXP 	slider: autoDraw = True
+1.9948 	DATA 	Mouse: Left button down, pos=(478,153)
+2.0094 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.0261 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.0427 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.0595 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.0760 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.0931 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.1093 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.1260 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.1430 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.1595 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.1760 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.1930 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.2093 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.2169 	DATA 	Mouse:  Left button up, pos=(478,153)
+2.2257 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.2800 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.2807 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'study_word': 'guitar', 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+2.2882 	EXP 	text: autoDraw = False
+2.2882 	EXP 	slider: autoDraw = False
+2.2882 	EXP 	text: height = np.float64(0.05000000000000001)
+2.2882 	EXP 	text: height = np.float64(0.05000000000000001)
+2.2882 	EXP 	text: height = np.float64(0.05000000000000001)
+2.2882 	EXP 	text: text = 'guitar'
+2.2882 	EXP 	slider: markerPos = None
+2.2882 	EXP 	slider: markerPos = None
+2.2882 	EXP 	text: autoDraw = True
+2.2882 	EXP 	slider: autoDraw = True
+2.7758 	DATA 	Mouse: Left button down, pos=(478,153)
+2.7919 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.8087 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.8253 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.8418 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.8588 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.8753 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.8922 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.9088 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.9254 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.9422 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.9588 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.9753 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+2.9918 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+3.0088 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+3.0115 	DATA 	Mouse:  Left button up, pos=(478,153)
+3.0252 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+3.0259 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'study_word': 'vase', 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+3.0416 	EXP 	text: autoDraw = False
+3.0416 	EXP 	slider: autoDraw = False
+3.0416 	EXP 	text: height = np.float64(0.05000000000000001)
+3.0416 	EXP 	text: height = np.float64(0.05000000000000001)
+3.0416 	EXP 	text: height = np.float64(0.05000000000000001)
+3.0416 	EXP 	text: text = 'vase'
+3.0416 	EXP 	slider: markerPos = None
+3.0416 	EXP 	slider: markerPos = None
+3.0416 	EXP 	text: autoDraw = True
+3.0416 	EXP 	slider: autoDraw = True
+3.4599 	DATA 	Mouse: Left button down, pos=(478,153)
+3.4746 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+3.4915 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+3.5079 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+3.5248 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+3.5416 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+3.5583 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+3.5747 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+3.5917 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+3.6081 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+3.6245 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+3.6416 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+3.6579 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+3.6747 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+3.6913 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+3.6944 	DATA 	Mouse:  Left button up, pos=(478,153)
+3.7077 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+3.7085 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'study_word': 'candle', 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+3.7242 	EXP 	text: autoDraw = False
+3.7242 	EXP 	slider: autoDraw = False
+3.7242 	EXP 	text: height = np.float64(0.05000000000000001)
+3.7242 	EXP 	text: height = np.float64(0.05000000000000001)
+3.7242 	EXP 	text: height = np.float64(0.05000000000000001)
+3.7242 	EXP 	text: text = 'candle'
+3.7242 	EXP 	slider: markerPos = None
+3.7242 	EXP 	slider: markerPos = None
+3.7242 	EXP 	text: autoDraw = True
+3.7242 	EXP 	slider: autoDraw = True
+4.1479 	DATA 	Mouse: Left button down, pos=(478,153)
+4.1739 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+4.1905 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+4.2073 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+4.2241 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+4.2407 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+4.2574 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+4.2743 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+4.2907 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+4.3071 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+4.3239 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+4.3405 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+4.3572 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+4.3657 	DATA 	Mouse:  Left button up, pos=(478,153)
+4.3736 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+4.3903 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+4.3910 	EXP 	New trial (rep=0, index=4): <Trial 4 (4 in rep 0) data={'study_word': 'piano', 'thisN': 4, 'thisTrialN': 4, 'thisRepN': 0}>
+4.4071 	EXP 	text: autoDraw = False
+4.4071 	EXP 	slider: autoDraw = False
+4.4071 	EXP 	text: height = np.float64(0.05000000000000001)
+4.4071 	EXP 	text: height = np.float64(0.05000000000000001)
+4.4071 	EXP 	text: height = np.float64(0.05000000000000001)
+4.4071 	EXP 	text: text = 'piano'
+4.4071 	EXP 	slider: markerPos = None
+4.4071 	EXP 	slider: markerPos = None
+4.4071 	EXP 	text: autoDraw = True
+4.4071 	EXP 	slider: autoDraw = True
+5.5417 	DATA 	Mouse: Left button down, pos=(478,153)
+5.5559 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+5.5725 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+5.5894 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+5.6063 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+5.6229 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+5.6392 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+5.6565 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+5.6726 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+5.6894 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+5.7059 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+5.7226 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+5.7394 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+5.7560 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+5.7654 	DATA 	Mouse:  Left button up, pos=(478,153)
+5.7722 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+5.7891 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+5.7900 	EXP 	New trial (rep=0, index=5): <Trial 5 (5 in rep 0) data={'study_word': 'flower', 'thisN': 5, 'thisTrialN': 5, 'thisRepN': 0}>
+5.8056 	EXP 	text: autoDraw = False
+5.8056 	EXP 	slider: autoDraw = False
+5.8056 	EXP 	text: height = np.float64(0.05000000000000001)
+5.8056 	EXP 	text: height = np.float64(0.05000000000000001)
+5.8056 	EXP 	text: height = np.float64(0.05000000000000001)
+5.8056 	EXP 	text: text = 'flower'
+5.8056 	EXP 	slider: markerPos = None
+5.8056 	EXP 	slider: markerPos = None
+5.8056 	EXP 	text: autoDraw = True
+5.8056 	EXP 	slider: autoDraw = True
+6.2899 	DATA 	Mouse: Left button down, pos=(478,153)
+6.3053 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+6.3219 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+6.3384 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+6.3552 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+6.3720 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+6.3887 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+6.4053 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+6.4217 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+6.4385 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+6.4554 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+6.4720 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+6.4885 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+6.5052 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+6.5064 	DATA 	Mouse:  Left button up, pos=(478,153)
+6.5215 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+6.5222 	EXP 	New trial (rep=0, index=6): <Trial 6 (6 in rep 0) data={'study_word': 'tiger', 'thisN': 6, 'thisTrialN': 6, 'thisRepN': 0}>
+6.5382 	EXP 	text: autoDraw = False
+6.5382 	EXP 	slider: autoDraw = False
+6.5382 	EXP 	text: height = np.float64(0.05000000000000001)
+6.5382 	EXP 	text: height = np.float64(0.05000000000000001)
+6.5382 	EXP 	text: height = np.float64(0.05000000000000001)
+6.5382 	EXP 	text: text = 'tiger'
+6.5382 	EXP 	slider: markerPos = None
+6.5382 	EXP 	slider: markerPos = None
+6.5382 	EXP 	text: autoDraw = True
+6.5382 	EXP 	slider: autoDraw = True
+7.0737 	DATA 	Mouse: Left button down, pos=(478,153)
+7.0878 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+7.1045 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+7.1211 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+7.1378 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+7.1548 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+7.1712 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+7.1881 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+7.2045 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+7.2213 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+7.2379 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+7.2546 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+7.2713 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+7.2876 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+7.2980 	DATA 	Mouse:  Left button up, pos=(478,153)
+7.3041 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+7.3209 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+7.3216 	EXP 	New trial (rep=0, index=7): <Trial 7 (7 in rep 0) data={'study_word': 'mirror', 'thisN': 7, 'thisTrialN': 7, 'thisRepN': 0}>
+7.3375 	EXP 	text: autoDraw = False
+7.3375 	EXP 	slider: autoDraw = False
+7.3375 	EXP 	text: height = np.float64(0.05000000000000001)
+7.3375 	EXP 	text: height = np.float64(0.05000000000000001)
+7.3375 	EXP 	text: height = np.float64(0.05000000000000001)
+7.3375 	EXP 	text: text = 'mirror'
+7.3375 	EXP 	slider: markerPos = None
+7.3375 	EXP 	slider: markerPos = None
+7.3375 	EXP 	text: autoDraw = True
+7.3375 	EXP 	slider: autoDraw = True
+8.0432 	DATA 	Mouse: Left button down, pos=(478,153)
+8.0702 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.0867 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.1034 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.1203 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.1369 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.1535 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.1701 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.1868 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.2035 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.2204 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.2368 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.2533 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.2704 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.2727 	DATA 	Mouse:  Left button up, pos=(478,153)
+8.2864 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.2874 	EXP 	New trial (rep=0, index=8): <Trial 8 (8 in rep 0) data={'study_word': 'book', 'thisN': 8, 'thisTrialN': 8, 'thisRepN': 0}>
+8.3031 	EXP 	text: autoDraw = False
+8.3031 	EXP 	slider: autoDraw = False
+8.3031 	EXP 	text: height = np.float64(0.05000000000000001)
+8.3031 	EXP 	text: height = np.float64(0.05000000000000001)
+8.3031 	EXP 	text: height = np.float64(0.05000000000000001)
+8.3031 	EXP 	text: text = 'book'
+8.3031 	EXP 	slider: markerPos = None
+8.3031 	EXP 	slider: markerPos = None
+8.3031 	EXP 	text: autoDraw = True
+8.3031 	EXP 	slider: autoDraw = True
+8.8876 	DATA 	Mouse: Left button down, pos=(478,153)
+8.9026 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.9194 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.9358 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.9528 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.9694 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+8.9860 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.0027 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.0193 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.0359 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.0526 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.0691 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.0860 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.1028 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.1136 	DATA 	Mouse:  Left button up, pos=(478,153)
+9.1192 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.1356 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.1363 	EXP 	New trial (rep=0, index=9): <Trial 9 (9 in rep 0) data={'study_word': 'basket', 'thisN': 9, 'thisTrialN': 9, 'thisRepN': 0}>
+9.1524 	EXP 	text: autoDraw = False
+9.1524 	EXP 	slider: autoDraw = False
+9.1524 	EXP 	text: height = np.float64(0.05000000000000001)
+9.1524 	EXP 	text: height = np.float64(0.05000000000000001)
+9.1524 	EXP 	text: height = np.float64(0.05000000000000001)
+9.1524 	EXP 	text: text = 'basket'
+9.1524 	EXP 	slider: markerPos = None
+9.1524 	EXP 	slider: markerPos = None
+9.1524 	EXP 	text: autoDraw = True
+9.1524 	EXP 	slider: autoDraw = True
+9.7540 	DATA 	Mouse: Left button down, pos=(478,153)
+9.7683 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.7851 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.8018 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.8184 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.8352 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.8521 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.8686 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.8852 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.9016 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.9183 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.9348 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.9516 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.9683 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.9698 	DATA 	Mouse:  Left button up, pos=(478,153)
+9.9849 	EXP 	slider: markerPos = np.float64(1.9322916666666667)
+9.9892 	EXP 	Imported OneDrive/Test_Words.xlsx as conditions, 15 conditions, 1 params
+9.9895 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'test_word': '_o_a_n_e', 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+10.0015 	EXP 	text: autoDraw = False
+10.0015 	EXP 	slider: autoDraw = False
+10.0015 	EXP 	text_2: height = np.float64(0.05000000000000001)
+10.0015 	EXP 	text_2: height = np.float64(0.05000000000000001)
+10.0015 	EXP 	text_2: height = np.float64(0.05000000000000001)
+10.0015 	EXP 	text_2: text = '_o_a_n_e'
+10.0015 	EXP 	text_2: autoDraw = True
+10.0015 	EXP 	textbox: autoDraw = True
+10.0015 	EXP 	text_3: autoDraw = True
+16.3645 	DATA 	Mouse: Left button down, pos=(725,143)
+16.3662 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'test_word': 't_g_r', 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+16.3788 	EXP 	text_2: autoDraw = False
+16.3788 	EXP 	textbox: autoDraw = False
+16.3788 	EXP 	text_3: autoDraw = False
+16.3788 	EXP 	text_2: height = np.float64(0.05000000000000001)
+16.3788 	EXP 	text_2: height = np.float64(0.05000000000000001)
+16.3788 	EXP 	text_2: height = np.float64(0.05000000000000001)
+16.3788 	EXP 	text_2: text = 't_g_r'
+16.3788 	EXP 	text_2: autoDraw = True
+16.3788 	EXP 	textbox: autoDraw = True
+16.3788 	EXP 	text_3: autoDraw = True
+16.5812 	DATA 	Mouse:  Left button up, pos=(725,143)
+17.5944 	DATA 	Keypress: t
+17.6047 	EXP 	Device response: <KeyPress from None: t=17.580981199862435, value=t, duration=None>
+17.6777 	EXP 	Device response: <KeyPress from None: t=17.580981199862435, value=t, duration=0.09282390004955232>
+18.3107 	DATA 	Keypress: i
+18.3140 	EXP 	Device response: <KeyPress from None: t=18.297730599995703, value=i, duration=None>
+18.3939 	EXP 	Device response: <KeyPress from None: t=18.297730599995703, value=i, duration=0.08350629988126457>
+18.5940 	DATA 	Keypress: g
+18.5988 	EXP 	Device response: <KeyPress from None: t=18.58895849995315, value=g, duration=None>
+18.6775 	EXP 	Device response: <KeyPress from None: t=18.58895849995315, value=g, duration=0.07749979989603162>
+18.7278 	DATA 	Keypress: e
+18.7293 	EXP 	Device response: <KeyPress from None: t=18.71442750003189, value=e, duration=None>
+18.8268 	EXP 	Device response: <KeyPress from None: t=18.71442750003189, value=e, duration=0.10619829990901053>
+18.9263 	DATA 	Keypress: r
+18.9269 	EXP 	Device response: <KeyPress from None: t=18.92184089985676, value=r, duration=None>
+19.0266 	EXP 	Device response: <KeyPress from None: t=18.92184089985676, value=r, duration=0.09244649996981025>
+19.9601 	DATA 	Mouse: Left button down, pos=(725,143)
+19.9622 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'test_word': 'c_m_r_', 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+19.9751 	EXP 	text_2: autoDraw = False
+19.9751 	EXP 	textbox: autoDraw = False
+19.9751 	EXP 	text_3: autoDraw = False
+19.9751 	EXP 	text_2: height = np.float64(0.05000000000000001)
+19.9751 	EXP 	text_2: height = np.float64(0.05000000000000001)
+19.9751 	EXP 	text_2: height = np.float64(0.05000000000000001)
+19.9751 	EXP 	text_2: text = 'c_m_r_'
+19.9751 	EXP 	text_2: autoDraw = True
+19.9751 	EXP 	textbox: autoDraw = True
+19.9751 	EXP 	text_3: autoDraw = True
+20.1939 	DATA 	Mouse:  Left button up, pos=(725,143)
+23.1561 	DATA 	Mouse: Left button down, pos=(725,143)
+23.1570 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'test_word': '_u_t_r', 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+23.1720 	EXP 	text_2: autoDraw = False
+23.1720 	EXP 	textbox: autoDraw = False
+23.1720 	EXP 	text_3: autoDraw = False
+23.1720 	EXP 	text_2: height = np.float64(0.05000000000000001)
+23.1720 	EXP 	text_2: height = np.float64(0.05000000000000001)
+23.1720 	EXP 	text_2: height = np.float64(0.05000000000000001)
+23.1720 	EXP 	text_2: text = '_u_t_r'
+23.1720 	EXP 	text_2: autoDraw = True
+23.1720 	EXP 	textbox: autoDraw = True
+23.1720 	EXP 	text_3: autoDraw = True
+23.3742 	DATA 	Mouse:  Left button up, pos=(725,143)
+24.5110 	DATA 	Keypress: g
+24.5215 	EXP 	Device response: <KeyPress from None: t=24.506478699855506, value=g, duration=None>
+24.6391 	EXP 	Device response: <KeyPress from None: t=24.506478699855506, value=g, duration=0.12560240016318858>
+24.7551 	DATA 	Keypress: u
+24.7609 	EXP 	Device response: <KeyPress from None: t=24.749831599881873, value=u, duration=None>
+24.8228 	EXP 	Device response: <KeyPress from None: t=24.749831599881873, value=u, duration=0.06790679995901883>
+24.9424 	DATA 	Keypress: i
+24.9550 	EXP 	Device response: <KeyPress from None: t=24.941787299932912, value=i, duration=None>
+25.0386 	EXP 	Device response: <KeyPress from None: t=24.941787299932912, value=i, duration=0.09037810005247593>
+25.2262 	DATA 	Keypress: t
+25.2375 	EXP 	Device response: <KeyPress from None: t=25.225767500000075, value=t, duration=None>
+25.3377 	EXP 	Device response: <KeyPress from None: t=25.225767500000075, value=t, duration=0.09663279983215034>
+25.4046 	DATA 	Keypress: a
+25.4096 	EXP 	Device response: <KeyPress from None: t=25.392432200023904, value=a, duration=None>
+25.5213 	EXP 	Device response: <KeyPress from None: t=25.392432200023904, value=a, duration=0.1151405000127852>
+25.6211 	DATA 	Keypress: r
+25.6224 	EXP 	Device response: <KeyPress from None: t=25.608330799965188, value=r, duration=None>
+25.7072 	EXP 	Device response: <KeyPress from None: t=25.608330799965188, value=r, duration=0.09674339997582138>
+26.6875 	DATA 	Mouse: Left button down, pos=(725,143)
+26.6891 	EXP 	New trial (rep=0, index=4): <Trial 4 (4 in rep 0) data={'test_word': '_a_e', 'thisN': 4, 'thisTrialN': 4, 'thisRepN': 0}>
+26.7018 	EXP 	text_2: autoDraw = False
+26.7018 	EXP 	textbox: autoDraw = False
+26.7018 	EXP 	text_3: autoDraw = False
+26.7018 	EXP 	text_2: height = np.float64(0.05000000000000001)
+26.7018 	EXP 	text_2: height = np.float64(0.05000000000000001)
+26.7018 	EXP 	text_2: height = np.float64(0.05000000000000001)
+26.7018 	EXP 	text_2: text = '_a_e'
+26.7018 	EXP 	text_2: autoDraw = True
+26.7018 	EXP 	textbox: autoDraw = True
+26.7018 	EXP 	text_3: autoDraw = True
+26.9042 	DATA 	Mouse:  Left button up, pos=(725,143)
+28.3370 	DATA 	Keypress: v
+28.3413 	EXP 	Device response: <KeyPress from None: t=28.335331700043753, value=v, duration=None>
+28.4355 	EXP 	Device response: <KeyPress from None: t=28.335331700043753, value=v, duration=0.092188699869439>
+28.4718 	DATA 	Keypress: a
+28.4849 	EXP 	Device response: <KeyPress from None: t=28.46867089997977, value=a, duration=None>
+28.5688 	EXP 	Device response: <KeyPress from None: t=28.46867089997977, value=a, duration=0.09243780001997948>
+28.6530 	DATA 	Keypress: s
+28.6576 	EXP 	Device response: <KeyPress from None: t=28.64944209996611, value=s, duration=None>
+28.7851 	EXP 	Device response: <KeyPress from None: t=28.64944209996611, value=s, duration=0.132353900000453>
+28.8699 	DATA 	Keypress: e
+28.8713 	EXP 	Device response: <KeyPress from None: t=28.86691979994066, value=e, duration=None>
+28.9679 	EXP 	Device response: <KeyPress from None: t=28.86691979994066, value=e, duration=0.09505679993890226>
+30.3378 	DATA 	Mouse: Left button down, pos=(725,143)
+30.3488 	EXP 	New trial (rep=0, index=5): <Trial 5 (5 in rep 0) data={'test_word': 'c_s_h_o_n', 'thisN': 5, 'thisTrialN': 5, 'thisRepN': 0}>
+30.3649 	EXP 	text_2: autoDraw = False
+30.3649 	EXP 	textbox: autoDraw = False
+30.3649 	EXP 	text_3: autoDraw = False
+30.3649 	EXP 	text_2: height = np.float64(0.05000000000000001)
+30.3649 	EXP 	text_2: height = np.float64(0.05000000000000001)
+30.3649 	EXP 	text_2: height = np.float64(0.05000000000000001)
+30.3649 	EXP 	text_2: text = 'c_s_h_o_n'
+30.3649 	EXP 	text_2: autoDraw = True
+30.3649 	EXP 	textbox: autoDraw = True
+30.3649 	EXP 	text_3: autoDraw = True
+30.5558 	DATA 	Mouse:  Left button up, pos=(725,143)
+32.1313 	DATA 	Keypress: c
+32.1354 	EXP 	Device response: <KeyPress from None: t=32.12957299989648, value=c, duration=None>
+32.2638 	EXP 	Device response: <KeyPress from None: t=32.12957299989648, value=c, duration=0.12820499995723367>
+32.3636 	DATA 	Keypress: u
+32.3646 	EXP 	Device response: <KeyPress from None: t=32.35604849993251, value=u, duration=None>
+32.4302 	EXP 	Device response: <KeyPress from None: t=32.35604849993251, value=u, duration=0.07136010006070137>
+32.5299 	DATA 	Keypress: s
+32.5309 	EXP 	Device response: <KeyPress from None: t=32.520519099896774, value=s, duration=None>
+32.6662 	DATA 	Keypress: h
+32.6801 	EXP 	Device response: <KeyPress from None: t=32.66577779990621, value=h, duration=None>
+32.6802 	EXP 	Device response: <KeyPress from None: t=32.520519099896774, value=s, duration=0.15839220001362264>
+32.7465 	EXP 	Device response: <KeyPress from None: t=32.66577779990621, value=h, duration=0.06942670000717044>
+32.9298 	DATA 	Keypress: i
+32.9304 	EXP 	Device response: <KeyPress from None: t=32.91689549991861, value=i, duration=None>
+32.9966 	EXP 	Device response: <KeyPress from None: t=32.91689549991861, value=i, duration=0.07266009994782507>
+33.0968 	DATA 	Keypress: o
+33.1022 	EXP 	Device response: <KeyPress from None: t=33.092077899957076, value=o, duration=None>
+33.1802 	EXP 	Device response: <KeyPress from None: t=33.092077899957076, value=o, duration=0.0792070000898093>
+33.3303 	DATA 	Keypress: n
+33.3349 	EXP 	Device response: <KeyPress from None: t=33.32622499996796, value=n, duration=None>
+33.3975 	EXP 	Device response: <KeyPress from None: t=33.32622499996796, value=n, duration=0.06198729993775487>
+34.6792 	DATA 	Mouse: Left button down, pos=(725,143)
+34.6806 	EXP 	New trial (rep=0, index=6): <Trial 6 (6 in rep 0) data={'test_word': 'c_n_l_', 'thisN': 6, 'thisTrialN': 6, 'thisRepN': 0}>
+34.6940 	EXP 	text_2: autoDraw = False
+34.6940 	EXP 	textbox: autoDraw = False
+34.6940 	EXP 	text_3: autoDraw = False
+34.6940 	EXP 	text_2: height = np.float64(0.05000000000000001)
+34.6940 	EXP 	text_2: height = np.float64(0.05000000000000001)
+34.6940 	EXP 	text_2: height = np.float64(0.05000000000000001)
+34.6940 	EXP 	text_2: text = 'c_n_l_'
+34.6940 	EXP 	text_2: autoDraw = True
+34.6940 	EXP 	textbox: autoDraw = True
+34.6940 	EXP 	text_3: autoDraw = True
+34.8964 	DATA 	Mouse:  Left button up, pos=(725,143)
+36.7787 	DATA 	Mouse: Left button down, pos=(725,143)
+36.7925 	EXP 	New trial (rep=0, index=7): <Trial 7 (7 in rep 0) data={'test_word': '_ia_n_', 'thisN': 7, 'thisTrialN': 7, 'thisRepN': 0}>
+36.8086 	EXP 	text_2: autoDraw = False
+36.8086 	EXP 	textbox: autoDraw = False
+36.8086 	EXP 	text_3: autoDraw = False
+36.8086 	EXP 	text_2: height = np.float64(0.05000000000000001)
+36.8086 	EXP 	text_2: height = np.float64(0.05000000000000001)
+36.8086 	EXP 	text_2: height = np.float64(0.05000000000000001)
+36.8086 	EXP 	text_2: text = '_ia_n_'
+36.8086 	EXP 	text_2: autoDraw = True
+36.8086 	EXP 	textbox: autoDraw = True
+36.8086 	EXP 	text_3: autoDraw = True
+36.9979 	DATA 	Mouse:  Left button up, pos=(725,143)
+37.6649 	DATA 	Keypress: p
+37.6755 	EXP 	Device response: <KeyPress from None: t=37.663162800017744, value=p, duration=None>
+37.7752 	EXP 	Device response: <KeyPress from None: t=37.663162800017744, value=p, duration=0.10746949980966747>
+37.9254 	DATA 	Keypress: i
+37.9264 	EXP 	Device response: <KeyPress from None: t=37.92103319987655, value=i, duration=None>
+38.0079 	EXP 	Device response: <KeyPress from None: t=37.92103319987655, value=i, duration=0.07228299998678267>
+38.0754 	DATA 	Keypress: a
+38.0761 	EXP 	Device response: <KeyPress from None: t=38.074973799986765, value=a, duration=None>
+38.1613 	EXP 	Device response: <KeyPress from None: t=38.074973799986765, value=a, duration=0.08411549986340106>
+38.7576 	DATA 	Keypress: n
+38.7588 	EXP 	Device response: <KeyPress from None: t=38.75057479995303, value=n, duration=None>
+38.8417 	EXP 	Device response: <KeyPress from None: t=38.75057479995303, value=n, duration=0.07862680009566247>
+38.9743 	DATA 	Keypress: o
+38.9756 	EXP 	Device response: <KeyPress from None: t=38.969124199822545, value=o, duration=None>
+39.0413 	EXP 	Device response: <KeyPress from None: t=38.969124199822545, value=o, duration=0.06253830017521977>
+39.9737 	DATA 	Mouse: Left button down, pos=(725,143)
+39.9749 	EXP 	New trial (rep=0, index=8): <Trial 8 (8 in rep 0) data={'test_word': 'b_s_e_', 'thisN': 8, 'thisTrialN': 8, 'thisRepN': 0}>
+39.9886 	EXP 	text_2: autoDraw = False
+39.9886 	EXP 	textbox: autoDraw = False
+39.9886 	EXP 	text_3: autoDraw = False
+39.9886 	EXP 	text_2: height = np.float64(0.05000000000000001)
+39.9886 	EXP 	text_2: height = np.float64(0.05000000000000001)
+39.9886 	EXP 	text_2: height = np.float64(0.05000000000000001)
+39.9886 	EXP 	text_2: text = 'b_s_e_'
+39.9886 	EXP 	text_2: autoDraw = True
+39.9886 	EXP 	textbox: autoDraw = True
+39.9886 	EXP 	text_3: autoDraw = True
+40.1895 	DATA 	Mouse:  Left button up, pos=(725,143)
+41.6047 	DATA 	Keypress: b
+41.6112 	EXP 	Device response: <KeyPress from None: t=41.60127029987052, value=b, duration=None>
+41.6883 	EXP 	Device response: <KeyPress from None: t=41.60127029987052, value=b, duration=0.07157790008932352>
+41.7220 	DATA 	Keypress: a
+41.7233 	EXP 	Device response: <KeyPress from None: t=41.71484379982576, value=a, duration=None>
+41.8221 	EXP 	Device response: <KeyPress from None: t=41.71484379982576, value=a, duration=0.09275460010394454>
+41.9546 	DATA 	Keypress: s
+41.9559 	EXP 	Device response: <KeyPress from None: t=41.948993099853396, value=s, duration=None>
+42.0718 	EXP 	Device response: <KeyPress from None: t=41.948993099853396, value=s, duration=0.11778500000946224>
+42.1216 	DATA 	Keypress: k
+42.1265 	EXP 	Device response: <KeyPress from None: t=42.11784829990938, value=k, duration=None>
+42.1882 	EXP 	Device response: <KeyPress from None: t=42.11784829990938, value=k, duration=0.0625672999303788>
+42.2383 	DATA 	Keypress: e
+42.2397 	EXP 	Device response: <KeyPress from None: t=42.231362299993634, value=e, duration=None>
+42.3733 	EXP 	Device response: <KeyPress from None: t=42.231362299993634, value=e, duration=0.1288459999486804>
+42.5045 	DATA 	Keypress: t
+42.5068 	EXP 	Device response: <KeyPress from None: t=42.49308709986508, value=t, duration=None>
+42.5879 	EXP 	Device response: <KeyPress from None: t=42.49308709986508, value=t, duration=0.09006730001419783>
+43.4539 	DATA 	Mouse: Left button down, pos=(725,143)
+43.4556 	EXP 	New trial (rep=0, index=9): <Trial 9 (9 in rep 0) data={'test_word': '_ea_o_', 'thisN': 9, 'thisTrialN': 9, 'thisRepN': 0}>
+43.4686 	EXP 	text_2: autoDraw = False
+43.4686 	EXP 	textbox: autoDraw = False
+43.4686 	EXP 	text_3: autoDraw = False
+43.4686 	EXP 	text_2: height = np.float64(0.05000000000000001)
+43.4686 	EXP 	text_2: height = np.float64(0.05000000000000001)
+43.4686 	EXP 	text_2: height = np.float64(0.05000000000000001)
+43.4686 	EXP 	text_2: text = '_ea_o_'
+43.4686 	EXP 	text_2: autoDraw = True
+43.4686 	EXP 	textbox: autoDraw = True
+43.4686 	EXP 	text_3: autoDraw = True
+43.6699 	DATA 	Mouse:  Left button up, pos=(725,143)
+46.2849 	DATA 	Mouse: Left button down, pos=(725,143)
+46.2861 	EXP 	New trial (rep=0, index=10): <Trial 10 (10 in rep 0) data={'test_word': 'f_o_e_', 'thisN': 10, 'thisTrialN': 10, 'thisRepN': 0}>
+46.2991 	EXP 	text_2: autoDraw = False
+46.2991 	EXP 	textbox: autoDraw = False
+46.2991 	EXP 	text_3: autoDraw = False
+46.2991 	EXP 	text_2: height = np.float64(0.05000000000000001)
+46.2991 	EXP 	text_2: height = np.float64(0.05000000000000001)
+46.2991 	EXP 	text_2: height = np.float64(0.05000000000000001)
+46.2991 	EXP 	text_2: text = 'f_o_e_'
+46.2991 	EXP 	text_2: autoDraw = True
+46.2991 	EXP 	textbox: autoDraw = True
+46.2991 	EXP 	text_3: autoDraw = True
+46.5031 	DATA 	Mouse:  Left button up, pos=(725,143)
+47.5990 	DATA 	Keypress: f
+47.6040 	EXP 	Device response: <KeyPress from None: t=47.595380999846384, value=f, duration=None>
+47.7171 	EXP 	Device response: <KeyPress from None: t=47.595380999846384, value=f, duration=0.10902189998887479>
+47.8039 	DATA 	Keypress: l
+47.8168 	EXP 	Device response: <KeyPress from None: t=47.80077930004336, value=l, duration=None>
+47.8840 	EXP 	Device response: <KeyPress from None: t=47.80077930004336, value=l, duration=0.07052909978665411>
+48.1991 	DATA 	Keypress: o
+48.2004 	EXP 	Device response: <KeyPress from None: t=48.19404609990306, value=o, duration=None>
+48.2494 	EXP 	Device response: <KeyPress from None: t=48.19404609990306, value=o, duration=0.05388469994068146>
+48.4371 	DATA 	Keypress: w
+48.4493 	EXP 	Device response: <KeyPress from None: t=48.43483079993166, value=w, duration=None>
+48.5656 	EXP 	Device response: <KeyPress from None: t=48.43483079993166, value=w, duration=0.12335080001503229>
+48.6823 	DATA 	Keypress: e
+48.6838 	EXP 	Device response: <KeyPress from None: t=48.68097330001183, value=e, duration=None>
+48.7810 	EXP 	Device response: <KeyPress from None: t=48.68097330001183, value=e, duration=0.08605889999307692>
+48.9152 	DATA 	Keypress: r
+48.9172 	EXP 	Device response: <KeyPress from None: t=48.90730209997855, value=r, duration=None>
+48.9983 	EXP 	Device response: <KeyPress from None: t=48.90730209997855, value=r, duration=0.08384540001861751>
+50.1472 	DATA 	Mouse: Left button down, pos=(725,143)
+50.1490 	EXP 	New trial (rep=0, index=11): <Trial 11 (11 in rep 0) data={'test_word': '_i_r_r', 'thisN': 11, 'thisTrialN': 11, 'thisRepN': 0}>
+50.1621 	EXP 	text_2: autoDraw = False
+50.1621 	EXP 	textbox: autoDraw = False
+50.1621 	EXP 	text_3: autoDraw = False
+50.1621 	EXP 	text_2: height = np.float64(0.05000000000000001)
+50.1621 	EXP 	text_2: height = np.float64(0.05000000000000001)
+50.1621 	EXP 	text_2: height = np.float64(0.05000000000000001)
+50.1621 	EXP 	text_2: text = '_i_r_r'
+50.1621 	EXP 	text_2: autoDraw = True
+50.1621 	EXP 	textbox: autoDraw = True
+50.1621 	EXP 	text_3: autoDraw = True
+50.3687 	DATA 	Mouse:  Left button up, pos=(725,143)
+53.4615 	DATA 	Keypress: m
+53.4666 	EXP 	Device response: <KeyPress from None: t=53.46001209993847, value=m, duration=None>
+53.5613 	EXP 	Device response: <KeyPress from None: t=53.46001209993847, value=m, duration=0.09451079997234046>
+53.7105 	DATA 	Keypress: i
+53.7122 	EXP 	Device response: <KeyPress from None: t=53.70834059990011, value=i, duration=None>
+53.8773 	EXP 	Device response: <KeyPress from None: t=53.70834059990011, value=i, duration=0.1626389001030475>
+54.0276 	DATA 	Keypress: r
+54.0289 	EXP 	Device response: <KeyPress from None: t=54.024694999912754, value=r, duration=None>
+54.1098 	EXP 	Device response: <KeyPress from None: t=54.024694999912754, value=r, duration=0.0689932000823319>
+54.2101 	DATA 	Keypress: r
+54.2120 	EXP 	Device response: <KeyPress from None: t=54.20334149990231, value=r, duration=None>
+54.2929 	EXP 	Device response: <KeyPress from None: t=54.20334149990231, value=r, duration=0.08688120008446276>
+54.3760 	DATA 	Keypress: o
+54.3773 	EXP 	Device response: <KeyPress from None: t=54.36477299989201, value=o, duration=None>
+54.4426 	EXP 	Device response: <KeyPress from None: t=54.36477299989201, value=o, duration=0.07366909994743764>
+54.8422 	DATA 	Keypress: r
+54.8435 	EXP 	Device response: <KeyPress from None: t=54.83110719989054, value=r, duration=None>
+54.9266 	EXP 	Device response: <KeyPress from None: t=54.83110719989054, value=r, duration=0.08340799994766712>
+56.1416 	DATA 	Mouse: Left button down, pos=(725,143)
+56.1435 	EXP 	New trial (rep=0, index=12): <Trial 12 (12 in rep 0) data={'test_word': '_oo_', 'thisN': 12, 'thisTrialN': 12, 'thisRepN': 0}>
+56.1563 	EXP 	text_2: autoDraw = False
+56.1563 	EXP 	textbox: autoDraw = False
+56.1563 	EXP 	text_3: autoDraw = False
+56.1563 	EXP 	text_2: height = np.float64(0.05000000000000001)
+56.1563 	EXP 	text_2: height = np.float64(0.05000000000000001)
+56.1563 	EXP 	text_2: height = np.float64(0.05000000000000001)
+56.1563 	EXP 	text_2: text = '_oo_'
+56.1563 	EXP 	text_2: autoDraw = True
+56.1563 	EXP 	textbox: autoDraw = True
+56.1563 	EXP 	text_3: autoDraw = True
+56.3591 	DATA 	Mouse:  Left button up, pos=(725,143)
+57.2303 	DATA 	Keypress: b
+57.2394 	EXP 	Device response: <KeyPress from None: t=57.229489899938926, value=b, duration=None>
+57.3572 	EXP 	Device response: <KeyPress from None: t=57.229489899938926, value=b, duration=0.11487889988347888>
+57.4101 	DATA 	Keypress: o
+57.4232 	EXP 	Device response: <KeyPress from None: t=57.40712459990755, value=o, duration=None>
+57.4896 	EXP 	Device response: <KeyPress from None: t=57.40712459990755, value=o, duration=0.06769970012828708>
+57.5731 	DATA 	Keypress: o
+57.5746 	EXP 	Device response: <KeyPress from None: t=57.56873229984194, value=o, duration=None>
+57.6399 	EXP 	Device response: <KeyPress from None: t=57.56873229984194, value=o, duration=0.0613433001562953>
+57.7399 	DATA 	Keypress: k
+57.7414 	EXP 	Device response: <KeyPress from None: t=57.72647919994779, value=k, duration=None>
+57.8242 	EXP 	Device response: <KeyPress from None: t=57.72647919994779, value=k, duration=0.08655999996699393>
+58.9919 	DATA 	Mouse: Left button down, pos=(725,143)
+59.0048 	EXP 	New trial (rep=0, index=13): <Trial 13 (13 in rep 0) data={'test_word': '_p_a_d_', 'thisN': 13, 'thisTrialN': 13, 'thisRepN': 0}>
+59.0202 	EXP 	text_2: autoDraw = False
+59.0202 	EXP 	textbox: autoDraw = False
+59.0202 	EXP 	text_3: autoDraw = False
+59.0202 	EXP 	text_2: height = np.float64(0.05000000000000001)
+59.0202 	EXP 	text_2: height = np.float64(0.05000000000000001)
+59.0202 	EXP 	text_2: height = np.float64(0.05000000000000001)
+59.0202 	EXP 	text_2: text = '_p_a_d_'
+59.0202 	EXP 	text_2: autoDraw = True
+59.0202 	EXP 	textbox: autoDraw = True
+59.0202 	EXP 	text_3: autoDraw = True
+59.2123 	DATA 	Mouse:  Left button up, pos=(725,143)
+60.0909 	DATA 	Mouse: Left button down, pos=(725,143)
+60.1030 	EXP 	New trial (rep=0, index=14): <Trial 14 (14 in rep 0) data={'test_word': '_o_s_', 'thisN': 14, 'thisTrialN': 14, 'thisRepN': 0}>
+60.1189 	EXP 	text_2: autoDraw = False
+60.1189 	EXP 	textbox: autoDraw = False
+60.1189 	EXP 	text_3: autoDraw = False
+60.1189 	EXP 	text_2: height = np.float64(0.05000000000000001)
+60.1189 	EXP 	text_2: height = np.float64(0.05000000000000001)
+60.1189 	EXP 	text_2: height = np.float64(0.05000000000000001)
+60.1189 	EXP 	text_2: text = '_o_s_'
+60.1189 	EXP 	text_2: autoDraw = True
+60.1189 	EXP 	textbox: autoDraw = True
+60.1189 	EXP 	text_3: autoDraw = True
+60.3201 	DATA 	Mouse:  Left button up, pos=(725,143)
+61.2365 	DATA 	Mouse: Left button down, pos=(725,143)
+61.2511 	EXP 	text_2: autoDraw = False
+61.2511 	EXP 	textbox: autoDraw = False
+61.2511 	EXP 	text_3: autoDraw = False
+61.2513 	EXP 	Word priming: status = STOPPED
+61.2585 	INFO 	saved data to 'C:\\Users\\fazil\\data\\1_Word priming_2025-10-13_22h52.38.828.csv'
+61.2601 	INFO 	saved data to C:\Users\fazil\data\1_Word priming_2025-10-13_22h52.38.828.psydat
+61.4954 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
